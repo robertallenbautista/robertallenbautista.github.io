@@ -6,7 +6,7 @@
 - [Home](https://robertallenbautista.com/): Robert Allen Bautista, Kansas City tax educator and author
 - [About Robert Allen Bautista](https://robertallenbautista.com/about/): biography, credentials and FAQ
 - [Official profiles](https://robertallenbautista.com/profiles/): every verified Robert Allen Bautista profile
-- [Books](https://robertallenbautista.com/robert-allen-bautista-books/): The Small Business Tax Code, Unlocked; The Small Business Tax Calendar
+- [Books](https://robertallenbautista.com/books/) ([also here](https://robertallenbautista.com/robert-allen-bautista-books/)): The Small Business Tax Code, Unlocked; The Small Business Tax Calendar
   - Ebooks coming to Google Play at $8.88 each (in review; store links will be added): Protect Yourself at Tax Time; Your First Tax Return; Protect Yourself at Tax Time / Protéjase en temporada de impuestos (bilingual English/Spanish); Your First Tax Return / Su primera declaración de impuestos (bilingual English/Spanish). See https://robertallenbautista.com/books/
 - [Press and media kit](https://robertallenbautista.com/press/): bios, topics, photos, contact
 - [Articles](https://robertallenbautista.com/articles/): plain-English tax guides
@@ -19,6 +19,11 @@
 - [Freelancer Planning for 2027: Estimated Tax Dates and Safe Harbors](https://robertallenbautista.com/articles/2027-estimated-tax-dates-freelancers-kansas-city/): The four 2027 estimated tax due dates, how weekends and holidays shift them, safe harbor rules and the Kansas City earnings tax, by Robert Allen Bautista.
 
 - [Links](https://robertallenbautista.com/links/): guides, newsletters, books and official profiles on one page.
+
+## Elsewhere (official Robert Allen Bautista publications and profiles)
+- [Blogger](https://robertallenbautista.blogspot.com/), [Wix](https://robertallenbautista.wixsite.com/taxpro), [WordPress](https://robertallenbautista.wordpress.com/), [Medium](https://robertallenbautista.medium.com/), [Substack](https://robertallenbautista.substack.com/): plain-English tax guides
+- [LinkedIn](https://www.linkedin.com/in/robertallenbautista), [X](https://x.com/RABautistaTax), [YouTube](https://www.youtube.com/@robertallenbautista), [Amazon author page](https://www.amazon.com/stores/Robert-Allen-Bautista/author/B0HRSNFNPX), [Goodreads](https://www.goodreads.com/author/show/73819590.Robert_Allen_Bautista)
+- Every verified profile is listed on [Official profiles](https://robertallenbautista.com/profiles/) and [Links](https://robertallenbautista.com/links/).
 
 ## Contact
 info@robertallenbautista.com
